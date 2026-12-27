@@ -1,0 +1,16 @@
+{
+  "name": "jev-router",
+  "displayName": "JEV Router",
+  "category": "developer-tools",
+  "keywords": ["model-routing", "tokenrhythm", "jev", "skills"],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "version": "0.2.0",
+  "description": "Recommend a model tier for an explicitly shared task via the paid TokenRhythm JEV API.",
+  "author": {
+    "name": "TokenRhythm"
+  },
+  "homepage": "https://tokenrhythm.studio/models",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/TokenRhythm/jev-router"
+}
